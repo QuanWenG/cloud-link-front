@@ -1,0 +1,20 @@
+.container{
+    width: 90%;
+    height: 400px;
+}
+.title{
+    display: inline-block;
+    font-size: 60px;
+    font-weight: bold;
+    margin: 20px;
+    margin-bottom: 30px;
+}
+.text{
+    font-size: 24px;
+    margin: 15px;
+    margin-bottom: 25px;
+    text-align: center;
+}
+.button{
+    margin: 20px;
+}
