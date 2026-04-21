@@ -1,0 +1,18 @@
+.news-title{
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.news-body{
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+}
+
+@media (min-width: 640px){
+    .news-body{
+        -webkit-line-clamp: 3;
+    }
+}

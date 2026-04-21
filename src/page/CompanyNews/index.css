@@ -1,0 +1,15 @@
+.company-news-container{
+    width: 90%;
+    margin-left: auto;
+    margin-right: auto;
+    /* background-color: blue; */
+    border-radius: 20px;
+}
+
+.company-news-header{
+    font-size: 30px;
+    font-weight: bold;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    /* background-color: red; */
+}

@@ -1,11 +1,9 @@
-.container{
+.company-info-container{
     width: 90%;
-    margin: auto;
+    margin-left: auto;
+    margin-right: auto;
     /* background-color: blue; */
     border-radius: 20px;
-}
-.min-h-screen{
-    min-height: calc(100vh - 100px);
 }
 .card{
     background-color: rgba(253, 203, 101, 0.8);
