@@ -4,7 +4,7 @@ import './index.css'
 
 const CompanyInfo = () => {
     return(
-        <main className="flex flex-col items-center min-h-[calc(100vh-100px)] pt-4 sm:pt-3">
+        <main className="company-info-page flex flex-col items-center min-h-[calc(100vh-100px)] pt-4 sm:pt-3">
             <div className="company-info-container mx-auto p-4 w-full"> 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6">
                 

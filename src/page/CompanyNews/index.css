@@ -1,3 +1,9 @@
+.company-news-page{
+    width: 100%;
+    background-color: #ffffff;
+    background-image: linear-gradient(to right top, rgba(209, 107, 165, 0.32), rgba(199, 119, 185, 0.32), rgba(186, 131, 202, 0.32), rgba(170, 143, 216, 0.32), rgba(154, 154, 225, 0.32), rgba(138, 167, 236, 0.32), rgba(121, 179, 244, 0.32), rgba(105, 191, 248, 0.32), rgba(82, 207, 254, 0.32), rgba(65, 223, 255, 0.32), rgba(70, 238, 250, 0.32), rgba(95, 251, 241, 0.32));
+}
+
 .company-news-container{
     width: 90%;
     margin-left: auto;

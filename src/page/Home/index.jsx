@@ -4,7 +4,7 @@ import './index.css'
 
 const Home = () => {
     return (
-        <div className={classNames('flex','flex-col','flex-1','justify-center','items-center')}>
+        <div className={classNames('home-page','flex','flex-col','w-full','min-h-[calc(100vh-100px)]','justify-center','items-center')}>
             <div className={classNames('title')}>
                 <span>云智链</span>
             </div>
