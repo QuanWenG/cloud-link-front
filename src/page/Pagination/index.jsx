@@ -1,9 +1,11 @@
 import { Pagination } from "@heroui/react";
-import { useState } from "react";
+import { useDispatch } from "react-redux";
+import { setNewsPage } from "@/store/modules/newsSlice";
 
-export function PaginationWithEllipsis() {
-  const [page, setPage] = useState(1);
-  const totalPages = 12;
+export function PaginationWithEllipsis({ page, totalPages }) {
+  const dispatch = useDispatch();
+  const safeTotalPages = Math.max(totalPages || 1, 1);
+  const setPage = (nextPage) => dispatch(setNewsPage(nextPage));
 
   const getPageNumbers = () => {
     const pages = [];
@@ -14,17 +16,19 @@ export function PaginationWithEllipsis() {
     }
 
     const start = Math.max(2, page - 1);
-    const end = Math.min(totalPages - 1, page + 1);
+    const end = Math.min(safeTotalPages - 1, page + 1);
 
     for (let i = start; i <= end; i++) {
       pages.push(i);
     }
 
-    if (page < totalPages - 2) {
+    if (page < safeTotalPages - 2) {
       pages.push("ellipsis");
     }
 
-    pages.push(totalPages);
+    if (safeTotalPages > 1) {
+      pages.push(safeTotalPages);
+    }
     return pages;
   };
 
@@ -35,7 +39,7 @@ export function PaginationWithEllipsis() {
           <Pagination.Item>
             <Pagination.Previous
               isDisabled={page === 1}
-              onPress={() => setPage((p) => p - 1)}
+              onPress={() => setPage(page - 1)}
             >
               <Pagination.PreviousIcon />
               <span>上一页</span>
@@ -61,8 +65,8 @@ export function PaginationWithEllipsis() {
 
           <Pagination.Item>
             <Pagination.Next
-              isDisabled={page === totalPages}
-              onPress={() => setPage((p) => p + 1)}
+              isDisabled={page === safeTotalPages}
+              onPress={() => setPage(page + 1)}
             >
               <span>下一页</span>
               <Pagination.NextIcon />
