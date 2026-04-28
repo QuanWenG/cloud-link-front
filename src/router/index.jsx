@@ -4,6 +4,7 @@ import Home from '@/page/Home'
 import CompanyInfo from '@/page/CompanyInfo'
 import ContactUs from '@/page/ContactUs'
 import CompanyNews from '@/page/CompanyNews'
+import ProductDetail from '@/page/ProductDetail'
 
 const router = createBrowserRouter([
     {
@@ -17,6 +18,10 @@ const router = createBrowserRouter([
             {
                 path: "company-info",
                 element: <CompanyInfo />
+            },
+            {
+                path: "product-detail/:id",
+                element: <ProductDetail />
             },
             {
                 path: "contact-us",

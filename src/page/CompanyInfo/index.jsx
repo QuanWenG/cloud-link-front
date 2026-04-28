@@ -1,7 +1,7 @@
 import classNames from "classnames"
-import { Button } from "@heroui/react"
 import { useEffect } from "react"
 import { useDispatch, useSelector } from "react-redux"
+import { Link } from "react-router-dom"
 import { fetchProducts } from "@/store/modules/productsSlice"
 import './index.css'
 
@@ -31,9 +31,9 @@ const CompanyInfo = () => {
                         <p className="text-gray-600 text-center">地区 {product.address}</p>
                         <p className="text-gray-600 text-center">{product.feature}</p>
                         <p className="text-gray-600 text-center">价格 {product.price}元/月起</p>
-                        <Button className={classNames('know-button')}>
+                        <Link to={`/product-detail/${product.id}`} className={classNames('know-button')}>
                             了解更多
-                        </Button>
+                        </Link>
                     </div>
                 ))}
             </div>
