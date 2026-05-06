@@ -5,6 +5,7 @@ import CompanyInfo from '@/page/CompanyInfo'
 import ContactUs from '@/page/ContactUs'
 import CompanyNews from '@/page/CompanyNews'
 import ProductDetail from '@/page/ProductDetail'
+import AdminPage from '@/page/Admin'
 
 const router = createBrowserRouter([
     {
@@ -32,6 +33,10 @@ const router = createBrowserRouter([
                 element: <CompanyNews />
             }
         ]
+    },
+    {
+        path: "/admin",
+        element: <AdminPage />
     }
 ])
 
